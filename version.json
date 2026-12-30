@@ -1,6 +1,6 @@
 {
-  "versionName": "4.9",
-  "versionCode": 31,
-  "notes": "Auditoria e robustez: atualizações validadas, progresso protegido e correções de interface.",
+  "versionName": "5.0",
+  "versionCode": 32,
+  "notes": "Fluidez automática com FPS opcional, sons por arquitetura do motor, peças realistas, rodas originais a rodar, condições de pista, fantasma local e telemetria.",
   "apkUrl": "https://raw.githubusercontent.com/miguelangelorzcos-tech/DynoRacerV2Updates/main/DynoRacerV2.apk"
 }
