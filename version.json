@@ -1,6 +1,6 @@
 {
-  "versionName": "4.8",
-  "versionCode": 30,
-  "notes": "Botão para abrir a playlist do YouTube Music enquanto jogas.",
+  "versionName": "4.9",
+  "versionCode": 31,
+  "notes": "Auditoria e robustez: atualizações validadas, progresso protegido e correções de interface.",
   "apkUrl": "https://raw.githubusercontent.com/miguelangelorzcos-tech/DynoRacerV2Updates/main/DynoRacerV2.apk"
 }
