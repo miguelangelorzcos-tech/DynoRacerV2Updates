@@ -1,6 +1,6 @@
 {
-  "versionName": "5.0",
-  "versionCode": 32,
-  "notes": "Fluidez automática com FPS opcional, sons por arquitetura do motor, peças realistas, rodas originais a rodar, condições de pista, fantasma local e telemetria.",
+  "versionName": "5.1",
+  "versionCode": 33,
+  "notes": "Caixa por mudança com gráfico, pressão do turbo por marcha, embraiagem por capacidade (Nm), volante a afetar subida de rotações, curva anterior no dyno, pinças/neon/vidros fumados e depósito reutilizável.",
   "apkUrl": "https://raw.githubusercontent.com/miguelangelorzcos-tech/DynoRacerV2Updates/main/DynoRacerV2.apk"
 }
