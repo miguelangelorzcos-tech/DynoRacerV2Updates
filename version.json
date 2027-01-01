@@ -1,6 +1,6 @@
 {
-  "versionName": "5.2",
-  "versionCode": 34,
-  "notes": "Correções visuais no telemóvel horizontal sem texto sobreposto/cortado; pinças originais sem marca vermelha por padrão; carro sem saltinhos ao ligar; corrida termina quando o jogador cruza a meta em 1.º ou 2.º. Sons dos motores refeitos e diferenciados por arquitetura/modelo (PD, VTEC, VR6, boxer, V8, rotary e outros), sem samples copiados. Soundtrack dos menus removida por agora.",
+  "versionName": "5.3",
+  "versionCode": 35,
+  "notes": "Sprites dos 96 carros com o novo pipeline pixel-art aprovado (paleta limitada, alfa limpo, pinças originais). Sons de motor reais por RPM: loops de gravações livres CC0/CC BY em 14 famílias (diesel, boxer, VTEC, VR6/V6, 5 cilindros, V8, V10, V12, rotary e outros) com crossfade por rotações e carga; créditos em Definições > Créditos dos sons. Sem soundtrack.",
   "apkUrl": "https://raw.githubusercontent.com/miguelangelorzcos-tech/DynoRacerV2Updates/main/DynoRacerV2.apk"
 }
