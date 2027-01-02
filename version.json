@@ -1,6 +1,6 @@
 {
-  "versionName": "5.4",
-  "versionCode": 36,
-  "notes": "Realismo de corrida: burnout interativo com janela de temperatura do pneu, staging nos feixes (pré-stage/stage/deep), EGT e opacímetro diesel ao vivo, desgaste persistente com reparação e risco de avaria, condições cola e poeira. Cada peça tem compromisso real (peso, lag, EGT, fumo, rolamento, janela do pneu) e ouve-se no som. Sons com carga assimétrica, eco por pista e Doppler do rival. Sem vibração nem soundtrack. Progresso guardado mantém-se ao atualizar por cima.",
+  "versionName": "5.5",
+  "versionCode": 37,
+  "notes": "Novo logo DynoRacerV2 (cromado + manómetro, escolhido pelo Miguel): logo no topo do jogo, ícone da app e ecrã de arranque novos. Mantém tudo da 5.4: realismo de corrida, compromissos das peças e sons com carga/eco. Progresso guardado mantém-se ao atualizar por cima.",
   "apkUrl": "https://raw.githubusercontent.com/miguelangelorzcos-tech/DynoRacerV2Updates/main/DynoRacerV2.apk"
 }
