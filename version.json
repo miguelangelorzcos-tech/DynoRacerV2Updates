@@ -1,6 +1,6 @@
 {
-  "versionName": "5.3",
-  "versionCode": 35,
-  "notes": "Sprites dos 96 carros com o novo pipeline pixel-art aprovado (paleta limitada, alfa limpo, pinças originais). Sons de motor reais por RPM: loops de gravações livres CC0/CC BY em 14 famílias (diesel, boxer, VTEC, VR6/V6, 5 cilindros, V8, V10, V12, rotary e outros) com crossfade por rotações e carga; créditos em Definições > Créditos dos sons. Sem soundtrack.",
+  "versionName": "5.4",
+  "versionCode": 36,
+  "notes": "Realismo de corrida: burnout interativo com janela de temperatura do pneu, staging nos feixes (pré-stage/stage/deep), EGT e opacímetro diesel ao vivo, desgaste persistente com reparação e risco de avaria, condições cola e poeira. Cada peça tem compromisso real (peso, lag, EGT, fumo, rolamento, janela do pneu) e ouve-se no som. Sons com carga assimétrica, eco por pista e Doppler do rival. Sem vibração nem soundtrack. Progresso guardado mantém-se ao atualizar por cima.",
   "apkUrl": "https://raw.githubusercontent.com/miguelangelorzcos-tech/DynoRacerV2Updates/main/DynoRacerV2.apk"
 }
